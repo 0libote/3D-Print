@@ -17,10 +17,10 @@
     "typecheck": "bun --bun tsc --noEmit"
   },
   "dependencies": {
-    "@astryxdesign/core": "^0.7.22",
-    "@astryxdesign/theme-stone": "^0.7.22",
+    "@astryxdesign/core": "^0.7.28",
+    "@astryxdesign/theme-stone": "^0.7.28",
     "@stylexjs/stylex": "^0.19.2",
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "web-push": "^4.0.0"
@@ -28,13 +28,13 @@
   "devDependencies": {
     "@stylexjs/unplugin": "^0.19.2",
     "@types/bun": "^1.4.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.1.0",
     "@types/web-push": "^3.6.4",
     "@vitejs/plugin-react": "^6.3.1",
-    "prettier": "3.10.2",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "prettier": "3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "engines": {
     "bun": "1.4.5"
