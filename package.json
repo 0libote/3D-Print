@@ -37,7 +37,7 @@
     "vite": "^8.4.6"
   },
   "engines": {
-    "bun": "1.4.5"
+    "bun": "1.5.0"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.5.0"
 }
